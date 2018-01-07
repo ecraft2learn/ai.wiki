@@ -1,0 +1,1 @@
+Documentation can be [here](https://ecraft2learn.github.io/ai/).
