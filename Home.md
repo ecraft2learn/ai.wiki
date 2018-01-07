@@ -1,1 +1,1 @@
-Documentation can be [here](https://ecraft2learn.github.io/ai/).
+Documentation can be found [here](https://ecraft2learn.github.io/ai/).
