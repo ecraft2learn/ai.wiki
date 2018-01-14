@@ -1,4 +1,4 @@
-This site is being used to experiment with making various AI cloud services available for programs by children. The speech input and output [Snap!](https://snap.berkeley.edu/) blocks work in Chrome without an account. Documentation can be found [here](https://ecraft2learn.github.io/ai/).
+This site is being used to experiment with making various AI cloud services available for programs created by children. The speech input and output [Snap!](https://snap.berkeley.edu/) blocks work in Chrome without an account. Documentation can be found [here](https://ecraft2learn.github.io/ai/).
 
 The vision services, however, require a key that can be obtained for free from nany vision service providers.
 
