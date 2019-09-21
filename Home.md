@@ -1,6 +1,8 @@
 Documentation and AI programming guides can be found [here](https://ecraft2learn.github.io/ai/).
 
-This site is being used to experiment with making various AI cloud services and deep learning libraries available for children to use in their programs. The speech input and output [Snap!](https://snap.berkeley.edu/) blocks work in Chrome without an account. The vision services, however, require a key that can be obtained for free from many vision service providers.
+This site is being used to experiment with making various AI cloud services and deep learning libraries available for children to use in their programs. The speech input and output [Snap!](https://snap.berkeley.edu/) blocks work in Chrome without an account. The machine learning blocks rely upon tensorflow.js which is compatible with most browsers. The word embedding blocks can run without any special requirements.
+
+The vision services, however, require a key that can be obtained for free from many vision service providers:
 
 **Microsoft's Cognitive Services.** You can get a [free account here](https://www.microsoft.com/cognitive-services/en-us/sign-up). The [free quotas](https://www.microsoft.com/cognitive-services/en-us/pricing) include 5000 photo recognitions per month.
 
